@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/vts.dir/userspace/vts/cli_handler.c.o CMakeFiles/vts.dir/userspace/vts/config.c.o CMakeFiles/vts.dir/userspace/vts/fifo.c.o CMakeFiles/vts.dir/userspace/vts/log.c.o CMakeFiles/vts.dir/userspace/vts/room.c.o CMakeFiles/vts.dir/userspace/vts/vts_main.c.o -o bin/vts  -lpthread 

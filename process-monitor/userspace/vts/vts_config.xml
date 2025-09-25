@@ -1,0 +1,6 @@
+<vts tcp="9000" udp="9001">
+  <room name="cpu0" kind="cpu" interval_ms="200"/>
+  <room name="mem0" kind="mem" interval_ms="300"/>
+  <room name="net0" kind="net" interval_ms="400"/>
+  <room name="io0"  kind="io"  interval_ms="500"/> <!-- thêm dòng này -->
+</vts>

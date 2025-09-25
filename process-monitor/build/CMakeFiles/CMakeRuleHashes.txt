@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+93498f7708c235d8d7ab9129f4f52e5c /home/kayu24/Desktop/process-monitor/kernel/my_driver.ko
+b951364e3590711ff618ffccce2b51d7 CMakeFiles/kernel

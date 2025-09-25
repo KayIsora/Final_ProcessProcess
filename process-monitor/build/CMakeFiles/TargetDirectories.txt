@@ -1,0 +1,9 @@
+/home/kayu24/Desktop/process-monitor/build/CMakeFiles/kernel.dir
+/home/kayu24/Desktop/process-monitor/build/CMakeFiles/vts.dir
+/home/kayu24/Desktop/process-monitor/build/CMakeFiles/system-monitor.dir
+/home/kayu24/Desktop/process-monitor/build/CMakeFiles/edit_cache.dir
+/home/kayu24/Desktop/process-monitor/build/CMakeFiles/rebuild_cache.dir
+/home/kayu24/Desktop/process-monitor/build/CMakeFiles/list_install_components.dir
+/home/kayu24/Desktop/process-monitor/build/CMakeFiles/install.dir
+/home/kayu24/Desktop/process-monitor/build/CMakeFiles/install/local.dir
+/home/kayu24/Desktop/process-monitor/build/CMakeFiles/install/strip.dir

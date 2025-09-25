@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/system-monitor.dir/cli/system_monitor.c.o" -o bin/system-monitor 
